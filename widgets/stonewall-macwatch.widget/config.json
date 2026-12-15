@@ -1,0 +1,15 @@
+{
+  "left": 368,
+  "top": 430,
+  "width": 344,
+  "refreshSeconds": 5,
+  "labels": {
+    "nsurlsessiond": "Background transfers",
+    "mDNSResponder": "DNS / discovery",
+    "cloudd": "iCloud service",
+    "bird": "iCloud Drive",
+    "softwareupdated": "macOS updates"
+  },
+  "maxApps": 10,
+  "bottomMargin": 12
+}

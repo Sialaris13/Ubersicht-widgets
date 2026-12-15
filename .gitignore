@@ -1,0 +1,13 @@
+.DS_Store
+backups/
+outputs/
+work/
+*.log
+*.local.json
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+__pycache__/
+*.pyc

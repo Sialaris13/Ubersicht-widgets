@@ -1,0 +1,19 @@
+{
+  "left": 16,
+  "top": 440,
+  "width": 344,
+  "refreshSeconds": 30,
+  "slowThresholdMs": 1500,
+  "sites": [
+    {
+      "id": "example-one",
+      "name": "Example One",
+      "url": "https://example.com/"
+    },
+    {
+      "id": "example-two",
+      "name": "Example Two",
+      "url": "https://example.org/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "left": 368,
+  "top": 270,
+  "width": 344,
+  "refreshSeconds": 30,
+  "bottomMargin": 12,
+  "volumes": [
+    {
+      "label": "Mac Data",
+      "path": "/System/Volumes/Data"
+    }
+  ]
+}

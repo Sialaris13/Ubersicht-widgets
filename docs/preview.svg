@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+<title id="title">Stonewall Widgets — illustrative layout</title><desc id="desc">Two columns of compact desktop panels. No live measurements are represented.</desc>
+<rect width="960" height="640" fill="#101923"/>
+<g font-family="monospace"><text x="40" y="44" fill="#d5e1e5" font-size="22">STONEWALL WIDGETS</text><text x="40" y="68" fill="#82949c" font-size="12">ILLUSTRATIVE LAYOUT · NO LIVE MEASUREMENTS</text>
+<g fill="#0d1318" stroke="#354750"><rect x="40" y="96" width="424" height="244" rx="10"/><rect x="40" y="348" width="424" height="248" rx="10"/><rect x="472" y="96" width="448" height="150" rx="10"/><rect x="472" y="254" width="448" height="130" rx="10"/><rect x="472" y="392" width="448" height="204" rx="10"/></g>
+<g fill="#8fdbc7" font-size="16"><text x="60" y="126">STONEWALL NETMON</text><text x="60" y="378">STONEWALL SITEWATCH</text><text x="492" y="126">STONEWALL SPEEDCHECK</text><text x="492" y="284">STONEWALL POWER + STORAGE</text><text x="492" y="422">STONEWALL MACWATCH</text></g>
+<g fill="#82949c" font-size="13"><text x="60" y="160">INTERFACE / LINK         —</text><text x="60" y="188">IPv4 / GATEWAY           —</text><text x="60" y="216">DNS CONFIG              —</text><text x="60" y="254">↓ TRAFFIC     —      ↑ TRAFFIC     —</text><text x="60" y="292">GATEWAY / INTERNET LATENCY       —</text><text x="60" y="318">Optional active probes · disclosed</text>
+<text x="60" y="414">SITE A                  PENDING</text><text x="60" y="444">HTTP —   TIME —   LAST SUCCESS —</text><text x="60" y="504">SITE B                  PENDING</text><text x="60" y="534">HTTP —   TIME —   LAST SUCCESS —</text><text x="60" y="578">Independent histories · shared status</text>
+<text x="492" y="158">DOWNLOAD — Mbps       UPLOAD — Mbps</text><text x="492" y="188">Responsiveness —     Idle latency —</text><text x="492" y="222" fill="#8fdbc7">[ RUN SPEED TEST ]     On demand only</text>
+<text x="492" y="318">BATTERY —      POWER SOURCE —</text><text x="492" y="350">CONFIGURED DRIVE       — GiB free</text>
+<text x="492" y="454">CPU —     RAM —     PRESSURE —</text><text x="492" y="482">APPLICATION / SERVICE     ↓ IN  ↑ OUT</text><text x="492" y="510">Reported apps             —     —</text><text x="492" y="538">Reported services         —     —</text><text x="492" y="574">Viewport-limited · scroll for more</text></g>
+<g stroke="#354750"><path d="M60 466H444M492 362H900"/></g>
+</g></svg>
